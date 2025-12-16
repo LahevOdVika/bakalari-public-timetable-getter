@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qI3+j89I58Q=",
+  "success": true,
+  "projectFilePath": "/home/lahev/RiderProjects/bakalari_public/bakalari_public/bakalari_public.csproj",
+  "expectedPackageFiles": [
+    "/home/lahev/.nuget/packages/htmlagilitypack/1.12.4/htmlagilitypack.1.12.4.nupkg.sha512",
+    "/home/lahev/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

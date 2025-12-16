@@ -1,0 +1,17 @@
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/bin/Debug/net10.0/bakalari_public
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/bin/Debug/net10.0/bakalari_public.deps.json
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/bin/Debug/net10.0/bakalari_public.runtimeconfig.json
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/bin/Debug/net10.0/bakalari_public.dll
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/bin/Debug/net10.0/bakalari_public.pdb
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/bin/Debug/net10.0/HtmlAgilityPack.dll
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.csproj.AssemblyReference.cache
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.GeneratedMSBuildEditorConfig.editorconfig
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.AssemblyInfoInputs.cache
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.AssemblyInfo.cs
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.csproj.CoreCompileInputs.cache
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari.3D1F29F2.Up2Date
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.dll
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/refint/bakalari_public.dll
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.pdb
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/bakalari_public.genruntimeconfig.cache
+/home/lahev/RiderProjects/bakalari_public/bakalari_public/obj/Debug/net10.0/ref/bakalari_public.dll
