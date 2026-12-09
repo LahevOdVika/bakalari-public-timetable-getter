@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("bakalari_public")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58f20b065c1366a2b234dbedec67f304355c4099")]
 [assembly: System.Reflection.AssemblyProductAttribute("bakalari_public")]
 [assembly: System.Reflection.AssemblyTitleAttribute("bakalari_public")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
